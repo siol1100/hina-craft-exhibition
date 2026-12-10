@@ -25,7 +25,8 @@ section{max-width:980px;margin:auto;padding:58px 24px}
 .section-title{font-family:'Shippori Mincho',serif;font-size:1.75rem;color:var(--mid);border-left:4px solid var(--red);padding-left:16px;margin-bottom:28px}
 .lead{color:var(--mid);margin-bottom:26px}
 .divider{height:1px;background:linear-gradient(to right,transparent,var(--border),transparent)}
-.about-section,.rules-section,.apply-section{background:#fff}
+.about-section,.apply-section{background:#fff}
+.rules-section{background:var(--light-pink)}
 .about-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .about-card{background:var(--light-pink);border:1px solid var(--border);padding:22px;border-radius:4px}
 .about-card.wide{grid-column:1/-1}
@@ -56,8 +57,24 @@ section{max-width:980px;margin:auto;padding:58px 24px}
 .btn.secondary{background:var(--mid)}
 .small-note{font-size:.86rem;color:var(--mid);margin-top:9px}
 .rules-list{list-style:none;display:grid;gap:12px}
-.rules-list li{background:var(--cream);border:1px solid var(--border);padding:16px 18px 16px 42px;position:relative}
+.rules-list li{background:#fff;border:1px solid var(--border);padding:18px 20px 18px 44px;position:relative}
 .rules-list li:before{content:"◆";position:absolute;left:18px;top:17px;color:var(--red);font-size:.75rem}
+
+.recruit-section{background:var(--dark);max-width:none}
+.recruit-inner{max-width:980px;margin:auto}
+.recruit-section .section-title{color:var(--pink)}
+.recruit-deadline{text-align:center;color:#fff;margin:-6px 0 24px;font-size:1rem}
+.recruit-deadline strong{display:block;color:var(--pink);font-size:1.25rem;margin-top:4px}
+.recruit-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.recruit-card{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.045);padding:24px;color:#fff}
+.recruit-card h3{font-family:'Shippori Mincho',serif;color:var(--pink);font-size:1.35rem;margin-bottom:8px}
+.recruit-card .recruit-place{font-weight:700;margin-bottom:6px}
+.recruit-card .small-note{color:rgba(255,255,255,.72);margin-bottom:14px}
+.recruit-map{margin-top:16px;border:1px solid rgba(255,255,255,.22);overflow:hidden;background:#fff}
+.recruit-map iframe{display:block;width:100%;height:320px;border:0}
+.recruit-actions{margin-top:14px}
+.recruit-actions .btn{margin-top:0}
+
 .fee-section{background:var(--dark);max-width:none}
 .fee-inner{max-width:980px;margin:auto}
 .fee-section .section-title{color:var(--pink)}
@@ -112,98 +129,63 @@ footer .footer-title{color:var(--pink);font-family:'Shippori Mincho',serif;font-
   <h2 class="section-title">開催概要</h2>
   <div class="about-grid">
     <div class="about-card">
-      <div class="label">3月27日（土）</div>
-      <div class="value">10:00〜16:00<br>西町一丁目・岩村本通り内</div>
+      <div class="label">開催日時　1日目</div>
+      <div class="value">2027年3月27日（土）9:30〜16:00</div>
+      <div class="small-note">車両通行止め予定 9:00〜17:00</div>
+      <div class="label" style="margin-top:14px">開催場所</div>
+      <div class="value">恵那市岩村町西町1丁目 岩村本通り内</div>
     </div>
     <div class="about-card">
-      <div class="label">3月28日（日）</div>
-      <div class="value">10:00〜15:00<br>岩村町545・第一駐車場内</div>
+      <div class="label">開催日時　2日目</div>
+      <div class="value">2027年3月28日（日）9:30〜15:00</div>
+      <div class="label" style="margin-top:14px">開催場所</div>
+      <div class="value">恵那市岩村町545　第一駐車場内</div>
     </div>
     <div class="about-card">
       <div class="label">募集規模</div>
       <div class="value">各日 約30店舗</div>
     </div>
-    <div class="about-card">
-      <div class="label">出展料</div>
-      <div class="value">1日 4,000円<br>2日間 6,000円</div>
-    </div>
     <div class="about-card wide">
       <div class="label">イベントについて</div>
-      <p>本イベントは、毎年3月に開催される<strong>「いわむら城下町のひなまつり」</strong>への協賛イベントです。ひなまつり期間中は、本通りなど町内約100ヶ所に雛人形が飾られます。そのにぎわいのなかで、ハンドメイド作家さんや職人さんが手作り作品を展示・販売します。</p>
+      <p>本イベントは、毎年3月に開催される<strong>「いわむら城下町のひなまつり」</strong>への協賛イベントです。ひなまつり期間中は、商店街をはじめ、町内約100か所に雛人形が飾られます。そのにぎわいのなかで、ハンドメイド作家さんや職人さんが手作り作品を展示・販売します。</p>
+    </div>
+  </div>
+</section>
+
+<section class="recruit-section">
+  <div class="recruit-inner">
+    <h2 class="section-title">出店者募集</h2>
+    <div class="recruit-deadline">
+      申込期限
+      <strong>2027年1月18日　消印有効</strong>
+    </div>
+    <div class="recruit-grid">
+      <div class="recruit-card">
+        <h3>3月27日（土）会場</h3>
+        <div class="recruit-place">恵那市岩村町 西町一丁目・岩村本通り内</div>
+        <p class="small-note">※ 岩村本通りは9:00〜17:00の車両通行止めを予定しています。</p>
+        <div class="recruit-map">
+          <iframe src="https://www.google.com/maps?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E6%81%B5%E9%82%A3%E5%B8%82%E5%B2%A9%E6%9D%91%E7%94%BA%E8%A5%BF%E7%94%BA%E4%B8%80%E4%B8%81%E7%9B%AE&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="3月27日 西町一丁目 岩村本通り Googleマップ"></iframe>
+        </div>
+        <div class="recruit-actions">
+          <a class="btn secondary" href="00_2_2026_map.pdf" target="_blank" rel="noopener">PDF地図を開く</a>
+        </div>
+      </div>
+      <div class="recruit-card">
+        <h3>3月28日（日）会場</h3>
+        <div class="recruit-place">恵那市岩村町545・第一駐車場内</div>
+        <div class="recruit-map">
+          <iframe src="https://www.google.com/maps?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E6%81%B5%E9%82%A3%E5%B8%82%E5%B2%A9%E6%9D%91%E7%94%BA545&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="3月28日 第一駐車場 Googleマップ"></iframe>
+        </div>
+        <div class="recruit-actions">
+          <a class="btn secondary" href="00_2_2026_map.pdf" target="_blank" rel="noopener">PDF地図を開く</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
 <div class="divider"></div>
-
-<section class="venue-select">
-  <h2 class="section-title">出展日・会場を確認する</h2>
-  <p class="lead">開催日は同じ岩村町内でも会場が異なります。出展を希望する日のカードをタップして、会場案内をご確認ください。</p>
-  <div class="venue-cards">
-    <a class="venue-card" href="#venue-27">
-      <div class="venue-date">3月27日（土）</div>
-      <div class="venue-name">恵那市岩村町西町一丁目・岩村本通り内</div>
-      <div class="venue-meta">開催時間 10:00〜16:00<br>募集規模 約30店舗</div>
-      <span class="venue-fee">1日出展 4,000円</span>
-      <span class="tap">会場地図・詳細を見る ↓</span>
-    </a>
-    <a class="venue-card" href="#venue-28">
-      <div class="venue-date">3月28日（日）</div>
-      <div class="venue-name">恵那市岩村町545・第一駐車場内</div>
-      <div class="venue-meta">開催時間 10:00〜15:00<br>募集規模 約30店舗</div>
-      <span class="venue-fee">1日出展 4,000円</span>
-      <span class="tap">会場地図・詳細を見る ↓</span>
-    </a>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<section class="venue-detail" id="venue-27">
-  <div class="detail-head">
-    <div>
-      <div class="detail-date">3月27日（土）会場</div>
-      <div class="detail-place">恵那市岩村町 西町一丁目・岩村本通り内</div>
-      <p class="small-note">※ 岩村本通りは9:00〜17:00の車両通行止めを予定しています。</p>
-    </div>
-    <div class="detail-fee">出展料<br><strong>1日 4,000円</strong><br>2日間 6,000円</div>
-  </div>
-  <div class="map-grid">
-    <div class="map-box">
-      <iframe src="https://www.google.com/maps?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E6%81%B5%E9%82%A3%E5%B8%82%E5%B2%A9%E6%9D%91%E7%94%BA%E8%A5%BF%E7%94%BA%E4%B8%80%E4%B8%81%E7%9B%AE&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="3月27日 西町一丁目 岩村本通り Googleマップ"></iframe>
-    </div>
-    <div class="map-box pdf-map">
-      <div class="icon">🗺️</div>
-      <strong>PDF版 会場地図</strong>
-      <p>27日のクラフトエリア・出展者駐車場を掲載した資料です。</p>
-      <a class="btn secondary" href="00_2_2026_map.pdf" target="_blank" rel="noopener">PDF地図を開く</a>
-    </div>
-  </div>
-</section>
-
-<section class="venue-detail alt" id="venue-28">
-  <div class="detail-head">
-    <div>
-      <div class="detail-date">3月28日（日）会場</div>
-      <div class="detail-place">恵那市岩村町545・第一駐車場内</div>
-    </div>
-    <div class="detail-fee">出展料<br><strong>1日 4,000円</strong><br>2日間 6,000円</div>
-  </div>
-  <div class="map-grid">
-    <div class="map-box">
-      <iframe src="https://www.google.com/maps?q=%E5%B2%90%E9%98%9C%E7%9C%8C%E6%81%B5%E9%82%A3%E5%B8%82%E5%B2%A9%E6%9D%91%E7%94%BA545&output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="3月28日 第一駐車場 Googleマップ"></iframe>
-    </div>
-    <div class="map-box pdf-map">
-      <div class="icon">🗺️</div>
-      <strong>PDF版 会場地図</strong>
-      <p>28日のクラフトエリア・出展者駐車場を掲載した資料です。</p>
-      <a class="btn secondary" href="00_2_2026_map.pdf" target="_blank" rel="noopener">PDF地図を開く</a>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
 <section class="rules-section">
   <h2 class="section-title">主な出展条件</h2>
   <ul class="rules-list">
